@@ -1,0 +1,5 @@
+<div class="dialog__dynamic-container" #container (click)="handleClick($event)">
+  <ng-content select="#dialogHeader"></ng-content>
+  <ng-content select="[dialog-body]"></ng-content>
+  <ng-content select="[dialog-footer]"></ng-content>
+</div>

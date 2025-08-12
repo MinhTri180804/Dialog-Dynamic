@@ -1,0 +1,36 @@
+:host {
+  --container-padding: 12px;
+  --container-border-radius: 8px;
+  --container-background-color: #fff;
+  --container-min-width: 520px;
+  --container-box-shadow: 0;
+  --container-top: 55%;
+  --container-left: 50%;
+  --container-z-index: 99;
+  --container-opacity: 0;
+}
+
+.dialog__dynamic-container {
+  position: fixed;
+  top: var(--container-top);
+  left: var(--container-left);
+  transform: translate(-50%, -50%);
+  min-width: var(--container-min-width);
+  background-color: var(--container-background-color);
+  border-radius: var(--container-border-radius);
+  padding: var(--container-padding);
+  box-shadow: var(--container-box-shadow);
+  z-index: var(--container-z-index);
+  min-height: 240px;
+  opacity: var(--container-opacity);
+  transition: all 0.3s ease;
+  scale: 0.8;
+  visibility: hidden;
+}
+
+.dialog__dynamic-container.open {
+  opacity: 1;
+  top: 50%;
+  scale: 1;
+  visibility: visible;
+}

@@ -1,0 +1,15 @@
+<div class="container">
+  <button class="btn-dialog" (click)="handleClick()">
+    {{ buttonContent() }}
+  </button>
+</div>
+
+<app-dialog-provider-component [(isOpen)]="isOpen">
+  <app-dialog-dynamic-component>
+    <div dialog-header>
+      <h2 #headerTitle>Title header</h2>
+    </div>
+    <div dialog-body></div>
+    <div dialog-footer></div>
+  </app-dialog-dynamic-component>
+</app-dialog-provider-component>
